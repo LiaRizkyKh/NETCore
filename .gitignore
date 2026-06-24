@@ -1,0 +1,15 @@
+bin/Debug/
+bin/Release/
+obj/Debug/
+/bin/Debug
+obj/
+.vs/
+WebAPI/.vs/
+.vscode/
+docs/
+keys/
+log*
+
+# Real secrets — never commit. Only the *.example templates are tracked.
+.env
+WebAPI/appsettings.json

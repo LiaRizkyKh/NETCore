@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="WebAPI.csproj" />
+  </Folder>
+  <Folder Name="/Clients/">
+    <Project Path="../BlazorServer/BlazorServer.csproj" Id="f1f29c0c-566a-402d-b00e-fdc4c196d103" />
+  </Folder>
+</Solution>

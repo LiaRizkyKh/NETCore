@@ -1,13 +1,12 @@
-bin/Debug/
-bin/Release/
-obj/Debug/
-/bin/Debug
-obj/
+WebAPI/bin/Debug/
+WebAPI/bin/Release/
+WebAPI/obj/Debug/
+WebAPI/bin/Debug
+WebAPI/obj/
 .vs/
 WebAPI/.vs/
 .vscode/
-docs/
-keys/
+WebAPI/.vscode/
 log*
 
 # Real secrets — never commit. Only the *.example templates are tracked.
